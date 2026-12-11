@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Calculator Grade System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Student Grade Calculation System</h1>
+    <p>Enter student information and manage subject grades.</p>
+
+    <form id="gradeForm">
+
+        <label for="firstName">First Name</label>
+        <input type="text" id="firstName"
+               placeholder="Enter first name" required>
+
+        <label for="middleName">Middle Name</label>
+        <input type="text" id="middleName"
+               placeholder="Enter middle name">
+
+        <label for="lastName">Last Name</label>
+        <input type="text" id="lastName"
+               placeholder="Enter last name" required>
+
+        <h3>Subjects and Grades</h3>
+
+        <div id="subjectList">
+            <div class="subject-row">
+                <input type="text" class="subject-name"
+                       placeholder="Subject name" required>
+
+                <input type="number" class="subject-grade"
+                       placeholder="Score" min="0" max="100"
+                       step="any" required>
+
+                <button type="button" class="delete-btn"
+                        onclick="deleteSubject(this)">X</button>
+            </div>
+        </div>
+
+        <button type="button" id="addSubject">
+            + Add Subject
+        </button>
+
+        <button type="submit">
+            Calculate Average
+        </button>
+
+        <button type="reset" class="clear">
+            Clear All
+        </button>
+
+    </form>
+
+    <div class="result">
+        <h2>Student Results</h2>
+        <p>Name: <span id="displayName">---</span></p>
+        <p>Subjects: <span id="subjectCount">0</span></p>
+        <p>Average: <span id="average">---</span></p>
+        <p>Equivalent Grade (1.00-5.00): <span id="equivalentGrade">---</span></p>
+        <p>Status: <span id="status">---</span></p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
